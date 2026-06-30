@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0B0F19;
+    color: #F1F5F9;
+  }
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222C44;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5A00;
+}
+
+/* Premium Background Glow & Mesh */
+.mesh-gradient {
+  background-color: #0B0F19;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(255, 90, 0, 0.1) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(13, 148, 136, 0.1) 0px, transparent 50%);
+}
+
+/* Glassmorphism panel styling */
+.glass-panel {
+  background: rgba(21, 28, 44, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(21, 28, 44, 0.85);
+  border-color: rgba(255, 90, 0, 0.25);
+  box-shadow: 0 10px 30px -10px rgba(255, 90, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Marquee infinite slider utility */
+.marquee-container {
+  overflow: hidden;
+  user-select: none;
+  display: flex;
+  width: 100%;
+}
+
+.marquee-content {
+  display: flex;
+  gap: 3rem;
+  flex-shrink: 0;
+  min-width: 100%;
+  justify-content: space-around;
+}
+
+/* Text glow */
+.text-glow {
+  text-shadow: 0 0 15px rgba(255, 90, 0, 0.4);
+}
+
+/* Border glow */
+.border-glow {
+  box-shadow: 0 0 20px 0px rgba(255, 90, 0, 0.15);
+}
